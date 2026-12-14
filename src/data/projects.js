@@ -1,3 +1,22 @@
+import hustlerDecisionFlow from "../assets/projects/hustler/decision-flow.png";
+import hustlerPortfolio from "../assets/projects/hustler/portfolio.png";
+import hustlerCryptoMarket from "../assets/projects/hustler/crypto-market.png";
+import hustlerBursaMarket from "../assets/projects/hustler/bursa-market.png";
+import calorieAiBreakdown from "../assets/projects/calorie/ai-breakdown.jpg";
+import calorieOverview from "../assets/projects/calorie/overview.jpg";
+import caloriePhotoAnalysis from "../assets/projects/calorie/photo-analysis.jpg";
+import calorieFoodSearch from "../assets/projects/calorie/food-search.jpg";
+import calorieTrends from "../assets/projects/calorie/trends.jpg";
+import calorieTargets from "../assets/projects/calorie/targets.jpg";
+import uitmarketplaceLocation from "../assets/projects/uitmarketplace/location.jpg";
+import uitmarketplaceProduct from "../assets/projects/uitmarketplace/product.jpg";
+import uitmarketplaceChat from "../assets/projects/uitmarketplace/chat.jpg";
+import leanaiStepVerified from "../assets/projects/leanai/step-verified.jpg";
+import leanaiStepRejected from "../assets/projects/leanai/step-rejected.jpg";
+import leanaiVerifying from "../assets/projects/leanai/verifying.jpg";
+import leanaiTimeline from "../assets/projects/leanai/timeline.jpg";
+import leanaiAnalytics from "../assets/projects/leanai/analytics.jpg";
+
 export const PROJECT_CATEGORIES = ["All", "AI & Automation", "Web Platforms"];
 
 export const PROJECTS = [
@@ -17,6 +36,12 @@ export const PROJECTS = [
       "4-page Streamlit dashboard visualizing the pipeline as a live, plain-English flowchart",
     ],
     technologies: ["Python", "Streamlit", "PostgreSQL", "Claude API", "Docker", "ccxt"],
+    images: [
+      { src: hustlerDecisionFlow, caption: "Live decision flow through the pipeline" },
+      { src: hustlerPortfolio, caption: "Portfolio dashboard with paper capital" },
+      { src: hustlerCryptoMarket, caption: "Crypto market universe" },
+      { src: hustlerBursaMarket, caption: "Bursa Malaysia market universe" },
+    ],
     links: {},
   },
   {
@@ -34,6 +59,14 @@ export const PROJECTS = [
       "Personalized TDEE & macro targets using the Mifflin-St Jeor formula, with an admin sign-up approval workflow",
     ],
     technologies: ["Next.js", "Supabase", "PostgreSQL", "Drizzle ORM", "Tailwind CSS", "Gemini API"],
+    images: [
+      { src: calorieAiBreakdown, caption: "AI calorie breakdown with confidence levels" },
+      { src: calorieOverview, caption: "Daily macro overview" },
+      { src: caloriePhotoAnalysis, caption: "Analyzing a food photo" },
+      { src: calorieFoodSearch, caption: "Food search and logging" },
+      { src: calorieTrends, caption: "Calorie, macro and weight trends" },
+      { src: calorieTargets, caption: "Weight logging and macro targets" },
+    ],
     links: {},
   },
   {
@@ -52,6 +85,11 @@ export const PROJECTS = [
       "Deployed to production on a DigitalOcean droplet with Nginx and a custom domain",
     ],
     technologies: ["Laravel", "PHP", "MySQL", "JavaScript", "Pusher", "DigitalOcean"],
+    images: [
+      { src: uitmarketplaceLocation, caption: "Location and radius selector" },
+      { src: uitmarketplaceProduct, caption: "Product detail page" },
+      { src: uitmarketplaceChat, caption: "Buyer and seller chat" },
+    ],
     links: {},
   },
   {
@@ -68,6 +106,13 @@ export const PROJECTS = [
       "Interactive Streamlit interface backed by a FastAPI service for inference",
     ],
     technologies: ["Python", "YOLO", "FastAPI", "Streamlit", "LLMs"],
+    images: [
+      { src: leanaiStepVerified, caption: "AI confirming a completed step" },
+      { src: leanaiStepRejected, caption: "AI flagging an incorrect assembly" },
+      { src: leanaiVerifying, caption: "Verification in progress" },
+      { src: leanaiTimeline, caption: "Lean action timeline" },
+      { src: leanaiAnalytics, caption: "Lean time analytics" },
+    ],
     links: {},
   },
 ];
